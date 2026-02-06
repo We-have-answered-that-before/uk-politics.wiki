@@ -101,4 +101,4 @@ Generally excluded from:
 ## Citations, Links and Further Reading
 
 * [Commons briefing on Asylum Support](https://commonslibrary.parliament.uk/research-briefings/SN01909)
-* [Turn 2 Us immigrations benefits guide] (https://www.turn2us.org.uk/get-support/information-for-your-situation/asylum-seekers/benefits-and-asylum-seekers)
+* [Turn 2 Us immigrations benefits guide](https://www.turn2us.org.uk/get-support/information-for-your-situation/asylum-seekers/benefits-and-asylum-seekers)
