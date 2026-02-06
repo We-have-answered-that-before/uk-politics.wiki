@@ -16,4 +16,3 @@ The group os know for regularly generating content for both opposing sides of a 
 
 * [Internet Research Agency](https://en.wikipedia.org/wiki/Internet_Research_Agency) (See the "Further Reading" Section at the bottom of the page for some great articles)
 * [Vladislav Surkov](https://en.wikipedia.org/wiki/Vladislav_Surkov)
-*
