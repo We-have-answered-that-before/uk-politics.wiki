@@ -50,11 +50,6 @@ Possible additional support includes:
 ### NHS Healthcare
 
 - Access to **free NHS treatment**, including GP services and hospital care.
-- May qualify for an **HC2 certificate** under the NHS Low Income Scheme covering:
-  - Prescriptions
-  - Dental treatment
-  - Eye tests and glasses
-  - Travel costs to medical appointments
 
 ### Education
 
@@ -91,7 +86,7 @@ Generally excluded from:
 | Housing | Provided if destitute (Section 95/98 support) |
 | Weekly cash support | £49.18 (self-catered) / ~£8.86 (full-board) |
 | Additional family payments | Yes (e.g. children, pregnancy) |
-| NHS care | Free access; HC2 cost exemptions possible |
+| NHS care | Some free access  |
 | Education for children | Free state education; childcare support |
 | Mainstream benefits | Not available |
 | Ability to work | Generally prohibited |
