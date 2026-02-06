@@ -146,6 +146,6 @@ However:
 
 ## Citations, Links and Further Reading
 
-* [https://en.wikipedia.org/wiki/Nazi_Party](https://en.wikipedia.org/wiki/Nazi_Party)
-* [https://en.wikipedia.org/wiki/Gregor_Strasser](https://en.wikipedia.org/wiki/Gregor_Strasser)
-* [https://en.wikipedia.org/wiki/Night_of_the_Long_Knives](https://en.wikipedia.org/wiki/Night_of_the_Long_Knives)
+* [Housing Act 1996 - Section 189 (Priority need for accommodation)](https://www.legislation.gov.uk/ukpga/1996/52/section/189)
+* [Armed Forces Covenant - Housing](https://www.armedforcescovenant.gov.uk/armed-forces-community/housing/)
+* [RBL Op Fortitude](https://www.britishlegion.org.uk/get-support/expert-guidance/housing/op-fortitude)
