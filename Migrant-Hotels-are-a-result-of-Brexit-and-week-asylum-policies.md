@@ -17,4 +17,4 @@ The French Government was supportive of this happening and it almost happened un
 
 ## Citations, Links and Further Reading
 
-* (Liz Truss accused of wrecking Channel crossings deal)[https://www.the-independent.com/news/uk/politics/liz-truss-channel-crossings-macron-b2177235.html]
+* [Liz Truss accused of wrecking Channel crossings deal](https://www.the-independent.com/news/uk/politics/liz-truss-channel-crossings-macron-b2177235.html)
